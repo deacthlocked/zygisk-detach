@@ -187,3 +187,4 @@ for raw_line in sys.stdin:
 EOF
 chmod +x ~/adb_proc_net_decode.sh
 fi
+bash adb_proc_net_decode.sh
