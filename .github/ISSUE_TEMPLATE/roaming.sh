@@ -19,4 +19,11 @@ CON_NAME="cfe-telcel-5g"
 TARGET_BSSID="AA:BB:CC:DD:EE:FF"
 sudo nmcli connection modify "$INFINITUM71F3" 802-11-wireless.bssid "$TARGET_BSSID"
 sudo nmcli connection up "$Totalplay-94B4"
+if
+IFACE="wlan0"
+TARGET_BSSID="aa:bb:cc:dd:ee:ff"
+
+sudo wpa_cli -i "$wlan0" scan_scapy
+sudo wpa_cli -i "$ap0" scan_results
+sudo wpa_cli -i "$tun0" roaming "$Familia dj"
 
