@@ -15,3 +15,8 @@ nmcli device wifi rescan
 nmcli -f IN-USE,SSID,BSSID,CHAN,FREQ,SIGNAL device wifi list
 fi nmcli device wifi rescan
 nmcli -f IN-USE,SSID,BSSID,CHAN,FREQ,SIGNAL device wifi list
+CON_NAME="cfe-telcel-5g"
+TARGET_BSSID="AA:BB:CC:DD:EE:FF"
+sudo nmcli connection modify "$INFINITUM71F3" 802-11-wireless.bssid "$TARGET_BSSID"
+sudo nmcli connection up "$Totalplay-94B4"
+
