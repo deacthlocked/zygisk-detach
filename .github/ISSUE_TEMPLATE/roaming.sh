@@ -10,5 +10,8 @@ def sudo journalctl -u NetworkManager -u wpa_supplicant --since "1 hour ago" --n
   grep -iE "roam|bssid|assoc|deauth|disassoc|auth|freq|channel|band|wifi|wlan"
 sudo journalctl -u NetworkManager -u wpa_supplicant --since "30 minutes ago" --no-pager
 nmcli -f IN-USE,SSID,BSSID,CHAN,FREQ,SIGNAL device wifi list | grep -E "IN-USE|\*"
-fi
-fi
+fi kali def set 28710418JE.
+nmcli device wifi rescan
+nmcli -f IN-USE,SSID,BSSID,CHAN,FREQ,SIGNAL device wifi list
+fi nmcli device wifi rescan
+nmcli -f IN-USE,SSID,BSSID,CHAN,FREQ,SIGNAL device wifi list
